@@ -1,0 +1,12 @@
+COVID-19 Quick Analysis Report
+
+Countries analyzed: Indonesia, United States, India, Brazil, United Kingdom
+
+Summary table saved to covid_summary.csv
+
+Brief conclusions:
+- Indonesia: total cases=2135998, 7d avg=18793, peaks=1, last_peak=2021-02-01, approx R_t=1.37
+- United States: total cases=33640501, 7d avg=12318, peaks=3, last_peak=2021-01-08, approx R_t=1.09
+- India: total cases=30316897, 7d avg=48433, peaks=2, last_peak=2021-05-08, approx R_t=0.89
+- Brazil: total cases=18448402, 7d avg=68795, peaks=3, last_peak=2021-03-27, approx R_t=0.89
+- United Kingdom: total cases=4771367, 7d avg=16404, peaks=3, last_peak=2021-01-09, approx R_t=1.47

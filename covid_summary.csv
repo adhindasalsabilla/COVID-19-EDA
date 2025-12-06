@@ -1,0 +1,6 @@
+country,total_cases_in_period,latest_7d_avg,n_peaks,last_peak_date,rt_latest_si5
+Indonesia,2135998,18793,1,2021-02-01,1.37
+United States,33640501,12318,3,2021-01-08,1.09
+India,30316897,48433,2,2021-05-08,0.89
+Brazil,18448402,68795,3,2021-03-27,0.89
+United Kingdom,4771367,16404,3,2021-01-09,1.47
